@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://designreadme.top/assets/41ee0c4c69719e1ef74385c1.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://designreadme.top/assets/d629b92ee0178474bece5b6c.svg" />
-    <img alt="ARK Survival Ascended Cheats banner" src="https://designreadme.top/assets/d629b92ee0178474bece5b6c.svg" width="100%" />
-  </picture>
-</p>
 
 <div align="center">
 
